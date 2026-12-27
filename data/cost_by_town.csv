@@ -1,0 +1,21 @@
+town,state,county,residential_jobs,median_sqft,median_cost_usd_2027_rates,p25_cost_usd,p75_cost_usd
+Surf City,NC,Pender,35,307,15160,9840,16970
+Topsail Beach,NC,Pender,21,311,13720,9500,19260
+Wrightsville Beach,NC,New Hanover,104,227,12830,6370,27730
+Murrells Inlet,SC,Georgetown/Horry,24,262,11370,9380,14200
+Sunset Beach,NC,Brunswick,24,220,11300,5780,15170
+Southport,NC,Brunswick,99,224,11210,4490,18140
+Leland,NC,Brunswick,25,250,10980,5200,16510
+Hampstead,NC,Pender,42,253,10650,6820,19260
+Oak Island,NC,Brunswick,153,230,10630,5920,18260
+North Topsail Beach,NC,Onslow,56,212,10290,3740,17860
+Wilmington,NC,New Hanover,195,223,10080,5840,20010
+Surfside Beach,SC,Horry,21,201,9550,5750,10920
+Myrtle Beach,SC,Horry,54,274,8840,6310,13110
+North Myrtle Beach,SC,Horry,68,223,8670,6340,17640
+Kure Beach,NC,New Hanover,63,146,8500,4920,14250
+Holden Beach,NC,Brunswick,25,265,7690,3810,22060
+Ocean Isle Beach,NC,Brunswick,23,112,7150,5870,17080
+Carolina Beach,NC,New Hanover,64,139,6920,4450,14450
+Little River,SC,Horry,27,158,6550,4360,9620
+All residential jobs,,,1382,209,9420,5500,17060

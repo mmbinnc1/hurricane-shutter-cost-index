@@ -1,0 +1,11 @@
+product,usd_per_sqft_installed,usd_per_motorized_opening,buildout_usd_per_ft_of_height
+Aluminum storm panels,22,0,0
+Clear storm panels,26,0,0
+Flat polycarbonate (Lexan),30,0,0
+Accordion,42,0,0
+Hurricane screen (motorized),54,1000,20
+"Roll-down, manual",60,0,20
+"Roll-down, motorized",60,1000,20
+"Bahama or colonial, decorative",62,0,0
+"Bahama or colonial, rated",65,0,0
+"Bahama, articulating",80,0,0
